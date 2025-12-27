@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Accent / Brand -->
+    <color name="accent_red">#E50914</color>
+    <color name="accent_red_variant">#CC0810</color>
+    <color name="accent_red_light">#FF2C39</color>
+
+    <!-- Compatibility primary names -->
+    <color name="colorPrimary">@color/accent_red</color>
+    <color name="colorPrimaryDark">@color/accent_red_variant</color>
+    <color name="colorAccent">@color/accent_red</color>
+
+    <!-- Dark palette -->
+    <color name="background_dark">#000000</color>
+    <color name="card_dark">#121212</color>
+    <color name="dark_black">#0A0A0A</color>
+    <color name="statusbar_dark">#000000</color>
+    <color name="navigation_dark">#0D0D0D</color>
+
+    <!-- Light palette (base / compatibility) -->
+    <color name="background_light">#FFFFFF</color>
+    <color name="card_light">#FFFFFF</color>
+    <color name="statusbar_light">#FFFFFF</color>
+    <color name="navigation_light">#FFFFFF</color>
+
+    <!-- Text -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#B3B3B3</color>
+
+    <!-- Simple tokens -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+    <!-- Bottom nav -->
+    <color name="nav_active">@color/accent_red</color>
+    <color name="nav_inactive">#9E9E9E</color>
+
+    <!-- Theme compatibility -->
+    <color name="colorBackground">@color/background_dark</color>
+    <color name="colorSurface">@color/card_dark</color>
+    <color name="colorOnPrimary">@color/text_primary</color>
+    <color name="colorOnSurface">@color/text_primary</color>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Hash Five</string>
+    <string name="product_image">Product image</string>
+    <string name="story_avatar">Story avatar</string>
+    <!-- add any other app strings you already had here -->
+</resources>

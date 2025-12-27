@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Night mode theme -->
+    <style name="Theme.Instagram" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/accent_red</item>
+        <item name="colorPrimaryVariant">@color/accent_red_variant</item>
+        <item name="colorOnPrimary">@color/text_primary</item>
+
+        <!-- dark backgrounds/surfaces -->
+        <item name="android:windowBackground">@color/background_dark</item>
+        <item name="colorBackground">@color/background_dark</item>
+        <item name="colorSurface">@color/card_dark</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+
+        <!-- status / navigation bars -->
+        <item name="android:statusBarColor">@color/statusbar_dark</item>
+        <item name="android:navigationBarColor">@color/navigation_dark</item>
+
+        <!-- component behavior -->
+        <item name="colorControlHighlight">@color/accent_red_light</item>
+        <item name="materialButtonStyle">@style/Widget.Instagram.Button</item>
+        <item name="bottomNavigationStyle">@style/Widget.Instagram.BottomNavigationView</item>
+
+        <!-- text -->
+        <item name="textAppearanceHeadline6">@style/TextAppearance.Instagram.Heading</item>
+        <item name="textAppearanceBody1">@style/TextAppearance.Instagram.Body</item>
+    </style>
+</resources>

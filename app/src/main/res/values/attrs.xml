@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Declare app theme color attributes used by themes / libraries -->
+    <attr name="colorBackground" format="color"/>
+    <attr name="colorSurface" format="color"/>
+    <attr name="colorOnSurface" format="color"/>
+    <attr name="statusBarColor" format="color"/>
+    <attr name="navigationBarColor" format="color"/>
+    <attr name="colorControlHighlight" format="color"/>
+</resources>

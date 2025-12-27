@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:app="http://schemas.android.com/apk/res-auto"
+        android:layout_width="84dp"
+        android:layout_height="match_parent"
+        android:padding="6dp">
+
+    <!-- Circular ring using CardView as container -->
+    <androidx.cardview.widget.CardView
+            android:layout_width="72dp"
+            android:layout_height="72dp"
+            app:cardCornerRadius="36dp"
+            app:cardElevation="4dp"
+            app:cardBackgroundColor="@color/card_dark"
+            android:layout_gravity="center">
+
+        <!-- Avatar image -->
+        <ImageView
+                android:id="@+id/ivStory"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:scaleType="centerCrop"
+                android:contentDescription="@string/story_avatar"
+                android:src="@drawable/placeholder_avatar" />
+
+    </androidx.cardview.widget.CardView>
+
+    <!-- optional small plus icon (for "your story") -->
+    <ImageView
+            android:id="@+id/ivAdd"
+            android:layout_width="22dp"
+            android:layout_height="22dp"
+            android:layout_gravity="bottom|end"
+            android:layout_marginEnd="4dp"
+            android:layout_marginBottom="4dp"
+            android:src="@drawable/ic_add_circle"
+            app:tint="@color/accent_red"
+            android:visibility="gone"/>
+</FrameLayout>

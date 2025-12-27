@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+        android:id="@+id/post_root"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="12dp">
+
+    <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+        <Button
+                android:id="@+id/btnPickImages"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Pick Images" />
+
+        <LinearLayout
+                android:id="@+id/llPicked"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:paddingTop="8dp" >
+            <!-- picked images will be added dynamically -->
+        </LinearLayout>
+
+        <EditText
+                android:id="@+id/etTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Product title"
+                android:layout_marginTop="12dp" />
+
+        <EditText
+                android:id="@+id/etPrice"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Price"
+                android:inputType="numberDecimal"
+                android:layout_marginTop="8dp" />
+
+        <EditText
+                android:id="@+id/etDesc"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Description"
+                android:layout_marginTop="8dp" />
+
+        <Button
+                android:id="@+id/btnSubmitProduct"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="Submit Product"
+                android:layout_marginTop="12dp" />
+
+        <TextView
+                android:id="@+id/tvStatus"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:text="Status"
+                android:visibility="gone" />
+
+    </LinearLayout>
+
+</ScrollView>

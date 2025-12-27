@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+            android:id="@+id/home"
+            android:icon="@drawable/ic_home"
+            android:title="Home" />
+
+    <item
+            android:id="@+id/chat"
+            android:icon="@drawable/ic_chat"
+            android:title="Chat" />
+
+    <!-- Marketplace tab (new) -->
+    <item
+            android:id="@+id/market"
+            android:icon="@drawable/ic_shop"
+            android:title="Market" />
+
+    <!-- Add more items if your app uses them -->
+    <item
+            android:id="@+id/add"
+            android:icon="@drawable/ic_add"
+            android:title="Add" />
+
+    <item
+            android:id="@+id/profile"
+            android:icon="@drawable/ic_profile"
+            android:title="Profile" />
+
+</menu>
